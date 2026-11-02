@@ -102,21 +102,25 @@ function MainApp({ authUser, onLogout }) {
           "Authorization": `Bearer ${authUser.token}`
         };
 
-        const txResponse = await fetch(`${API_BASE_URL}/api/Transactions?pageSize=100`, { headers }); 
+        const txResponse = await fetch(`${API_BASE_URL}/api/Transactions?pageSize=1000`, { headers }); 
         
         if (txResponse.ok) {
           const result = await txResponse.json();
           const cloudTxns = result.data || []; 
           
-          const formattedTxns = cloudTxns.map(tx => ({
-            ...tx,
-            id: tx.id,
-            date: tx.timestamp.split('T')[0], 
-            // 🚀 Now storing the FULL exact time from the database
-            time: new Date(tx.timestamp).toLocaleTimeString("en-GB", { hour: '2-digit', minute: '2-digit', second: '2-digit' }), 
-            glassType: tx.glassTypeId, 
-            add: tx.add || "N/A"
-          }));
+          const formattedTxns = cloudTxns.map(tx => {
+            const dt = tx.timestamp ? new Date(tx.timestamp) : new Date();
+            const localDate = `${dt.getFullYear()}-${String(dt.getMonth() + 1).padStart(2, '0')}-${String(dt.getDate()).padStart(2, '0')}`;
+            return {
+              ...tx,
+              id: tx.id,
+              date: localDate, 
+              // 🚀 Now storing the FULL exact time from the database
+              time: dt.toLocaleTimeString("en-GB", { hour: '2-digit', minute: '2-digit', second: '2-digit' }), 
+              glassType: tx.glassTypeId, 
+              add: tx.add || "N/A"
+            };
+          });
           setTxns(formattedTxns);
         } else {
            if(txResponse.status === 401) onLogout();
@@ -276,7 +280,7 @@ function MainApp({ authUser, onLogout }) {
         {tab === "print" && <LabelPrint stock={stock} />}
         {tab === "invoices" && <InvoiceList txns={txns} />}
         {tab === "browser" && <StockBrowser stock={stock} setStock={setStock} authUser={authUser} />}
-        {tab === "report" && <Report txns={txns} />}
+        {tab === "report" && <Report txns={txns} loading={loading} />}
         {tab === "admin" && <AdminPanel authUser={authUser} />}
         {tab === "feedback" && <Feedback />}
       </div>
