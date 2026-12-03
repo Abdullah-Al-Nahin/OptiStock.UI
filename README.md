@@ -1,16 +1,44 @@
-# React + Vite
+# OptiStock UI — Inventory & Stock Management Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Live Demo:** [https://opti-stock-ui.vercel.app](https://opti-stock-ui.vercel.app)
 
-Currently, two official plugins are available:
+**OptiStock UI** is a responsive web frontend for real-time warehouse inventory monitoring, SKU stock tracking, and supply operations. Built with **React 19**, **Vite 8**, and **Tailwind CSS v4**, it pairs with a modular REST backend (`OptiStock.API`) for fast operational workflows.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Key Highlights
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Real-Time Stock Visibility:** Clean, responsive interface for monitoring SKU quantities, stock movement, and reorder status.
+- **Modern React 19 Architecture:** Component-driven UI built on React 19 and Vite 8 for sub-second hot reloads and optimized production bundles.
+- **Tailwind CSS v4 Styling:** Responsive layout engineered for both desktop operations desks and tablet warehouse views.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- **UI Library:** React 19
+- **Build Tool:** Vite 8
+- **Styling:** Tailwind CSS v4 + PostCSS
+- **Hosting:** Vercel ([opti-stock-ui.vercel.app](https://opti-stock-ui.vercel.app))
+
+---
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+npm run preview
+```
+
+---
+
+## Author
+
+Developed by **[Abdullah Al Nahin](https://github.com/Abdullah-Al-Nahin)** — [Portfolio](https://abdullah-al-nahin.github.io)
