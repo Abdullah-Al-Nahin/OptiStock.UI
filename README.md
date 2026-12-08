@@ -1,8 +1,9 @@
 # OptiStock UI — Inventory & Stock Management Dashboard
 
-**Live Demo:** [https://opti-stock-ui.vercel.app](https://opti-stock-ui.vercel.app)
+**Live Demo:** [https://opti-stock-ui.vercel.app](https://opti-stock-ui.vercel.app)  
+**Case Study:** [Quantum Software — OptiStock UI](https://quantumsoftwarelabs.dev/work/optistock-ui)
 
-**OptiStock UI** is a responsive web frontend for real-time warehouse inventory monitoring, SKU stock tracking, and supply operations. Built with **React 19**, **Vite 8**, and **Tailwind CSS v4**, it pairs with a modular REST backend (`OptiStock.API`) for fast operational workflows.
+**OptiStock UI** is a responsive web frontend for real-time warehouse inventory monitoring, SKU stock tracking, and supply operations—built at **[Quantum Software Labs](https://quantumsoftwarelabs.dev)**. Engineered with **React 19**, **Vite 8**, and **Tailwind CSS v4**, it pairs with a modular REST backend (`OptiStock.API`) for fast operational workflows.
 
 ---
 
@@ -39,6 +40,6 @@ npm run preview
 
 ---
 
-## Author
+## Author & Studio
 
-Developed by **[Abdullah Al Nahin](https://github.com/Abdullah-Al-Nahin)** — [Portfolio](https://abdullah-al-nahin.github.io)
+Developed by **[Abdullah Al Nahin](https://quantumsoftwarelabs.dev/team/abdullah-al-nahin)** at **[Quantum Software Labs](https://quantumsoftwarelabs.dev)** ([Portfolio](https://abdullah-al-nahin.github.io)).
